@@ -173,6 +173,88 @@ export const STATE_ROUTES = {
       }
     ],
     surveyNote: 'Read the survey\'s common-course-numbering answer with iTransfer in mind: Illinois uses IAI codes instead of shared course numbers.'
+  },
+
+  PA: {
+    checked: 'December 1, 2026',
+    lede: 'In Pennsylvania, a set of foundation courses transfers among participating colleges, and certain associate degrees transfer with junior standing to a matching bachelor\'s program.',
+    routes: [
+      {
+        name: '30-Credit Transfer Framework',
+        what: 'Up to 30 credits of foundation courses transfer among participating Pennsylvania colleges and count toward nearly any degree.',
+        details: [
+          'PA College Transfer (collegetransfer.pa.gov) lists the Framework courses and the colleges that take part.',
+          'Check that both your current college and the one you want to transfer to participate.'
+        ],
+        link: { label: 'PA College Transfer: transfer courses', url: 'https://collegetransfer.pa.gov/Transfer-Courses' }
+      },
+      {
+        name: 'Statewide program-to-program articulation',
+        what: 'Finish certain associate degrees and you can transfer to a participating college with junior standing and at least 60 credits counted toward a matching bachelor\'s degree.',
+        details: [
+          'It works program by program: your associate degree has to line up with the bachelor\'s program you pick.',
+          'Not every college takes part, so check the list on PA College Transfer before you choose.'
+        ],
+        link: { label: 'PA College Transfer: for students', url: 'https://collegetransfer.pa.gov/Student' }
+      }
+    ]
+  },
+
+  OH: {
+    checked: 'December 1, 2026',
+    lede: 'In Ohio, credits transfer among public colleges and universities under statewide guarantees, and some high school career-tech classes can count for college credit.',
+    routes: [
+      {
+        name: 'Ohio Transfer 36',
+        what: 'Ohio Transfer 36 is the statewide general education agreement among all public colleges and universities. You\'re guaranteed transfer of applicable credits among them and fair treatment when those credits are applied to admission and degree requirements.',
+        details: [
+          'General education means the broad introductory courses most degrees require.',
+          'The guarantee covers Ohio\'s public colleges and universities, not private ones.'
+        ],
+        link: { label: 'Ohio Department of Higher Education: Ohio credit transfer programs', url: 'https://highered.ohio.gov/wps/portal/gov/odhe/students/current-college-students/transfer/ohio-credit-transfer-programs' }
+      },
+      {
+        name: 'Ohio Guaranteed Transfer Pathways',
+        what: 'A course-by-course path to an associate degree that is guaranteed to transfer to a bachelor\'s program in a related major at an Ohio public university.',
+        details: ['Built for associate-degree students who plan to finish a bachelor\'s at an Ohio public university.'],
+        link: { label: 'Ohio Department of Higher Education: college affordability strategies', url: 'https://highered.ohio.gov/students/pay-for-college/college-affordability-strategies' }
+      },
+      {
+        name: 'College credit for high school career-tech classes (CTAGs)',
+        what: 'Statewide agreements called Career-Technical Transfer Assurance Guides cover the most commonly taught career-tech courses. If you show proficiency in an approved high school program, you can fill out a verification form to get college credit.',
+        details: ['Ask your career-tech teacher or counselor whether your program is approved.'],
+        link: { label: 'Ohio Department of Higher Education: credit for prior learning', url: 'https://highered.ohio.gov/students/adult-learners/credit-for-prior-learning' }
+      }
+    ]
+  },
+
+  NC: {
+    checked: 'December 1, 2026',
+    lede: 'In North Carolina, community college graduates with an Associate in Arts or Associate in Science who get into a UNC System university transfer with junior status.',
+    routes: [
+      {
+        name: 'Comprehensive Articulation Agreement (CAA)',
+        what: 'The CAA covers all of North Carolina\'s community colleges and the UNC System. Graduate with an AA or AS, get admitted to a UNC System university, and you transfer with junior status.',
+        details: [
+          'You need a C or better in each course and at least a 2.0 overall GPA.',
+          'Admission isn\'t guaranteed to a specific campus, program or major.',
+          'Some majors need extra courses your community college may not offer, which can add time.'
+        ],
+        link: { label: 'UNC System: Comprehensive Articulation Agreement (PDF)', url: 'https://www.northcarolina.edu/wp-content/uploads/reports-and-documents/academic-affairs/caa-oct.-2022.pdf' }
+      },
+      {
+        name: 'Private colleges: the Independent CAA (ICAA)',
+        what: 'The CAA guarantees certain courses transfer to any state university you\'re accepted to, and to private four-year colleges that endorse the Independent Comprehensive Articulation Agreement.',
+        details: ['Not every private college takes part. Check the college\'s transfer page.'],
+        link: { label: 'CFNC: transfer student FAQs', url: 'https://www.cfnc.org/plan-your-future/plan-for-college/transfer-student-planner/transfer-student-faqs/' }
+      },
+      {
+        name: 'Transfer Guides',
+        what: 'UNC universities publish Transfer Guides that lay out community college courses leading to both an associate degree and a bachelor\'s degree at a specific university.',
+        details: ['They used to be called Baccalaureate Degree Plans.'],
+        link: { label: 'CFNC: Transfer Guides', url: 'https://www.cfnc.org/plan-your-future/plan-for-college/transfer-student-planner/to-unc-system-institutions/transfer-guides/' }
+      }
+    ]
   }
 
 };
