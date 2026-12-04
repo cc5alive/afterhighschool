@@ -1,6 +1,6 @@
 # CDS build
 
-Built 2026-11-16.
+Built 2026-12-04.
 
 | School | Year | Values published | Notes |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Built 2026-11-16.
 | binghamton-university | 2025-2026 | 50 |  |
 | boise-state-university | 2025-2026 | 6 |  |
 | boston-college | 2025-2026 | 41 | reader and Gemini read different documents (2025 vs 2024); used the reader one |
-| boston-university | 2025-2026 | 34 | reader and Gemini read different documents (2025 vs 2024); used the reader one; C11 buckets sum to 64.0; ed counts inconsistent (undefined, 2165) |
+| boston-university | 2025-2026 | 36 | reader and Gemini read different documents (2025 vs 2024); used the reader one; C11 buckets sum to 64.0; ed counts inconsistent (undefined, 2165) |
 | bowdoin-college | 2025-2026 | 41 |  |
 | bowie-state-university | 2025-2026 | 40 |  |
 | brandeis-university | 2025-2026 | 0 |  |
@@ -33,6 +33,7 @@ Built 2026-11-16.
 | california-polytechnic-state-university-san-luis-obispo | 2025-2026 | 42 |  |
 | california-state-polytechnic-university-humboldt | 2025-2026 | 41 |  |
 | california-state-polytechnic-university-pomona | 2025-2026 | 39 |  |
+| california-state-university-bakersfield | 2025-2026 | 42 |  |
 | california-state-university-chico | 2025-2026 | 43 | reader and Gemini read different documents (2025 vs 2023); used the reader one |
 | california-state-university-fullerton | 2025-2026 | 44 |  |
 | california-state-university-long-beach | 2025-2026 | 36 |  |
@@ -64,7 +65,7 @@ Built 2026-11-16.
 | commonwealth-university-of-pennsylvania | 2025-2026 | 26 |  |
 | connecticut-college | 2025-2026 | 34 | SAT 1160-1370 far from federal 1350-1500; ACT 26-32 far from federal 30-33 |
 | cornell-university | 2025-2026 | 43 |  |
-| creighton-university | 2025-2026 | 11 | C1 failed consistency (applied 6389, admitted 5888, enrolled 1248, federal admit rate 0.7975) |
+| creighton-university | 2025-2026 | 35 | C1 failed consistency (applied 6389, admitted 5888, enrolled 1248, federal admit rate 0.7975) |
 | cuny-bernard-m-baruch-college | 2024-2025 | 36 |  |
 | cuny-city-college | 2025-2026 | 0 |  |
 | cuny-john-jay-college-of-criminal-justice | 2023-2024 | 34 |  |
@@ -117,7 +118,7 @@ Built 2026-11-16.
 | johns-hopkins-university | 2025-2026 | 49 |  |
 | kansas-state-university | 2025-2026 | 45 |  |
 | kennesaw-state-university | 2025-2026 | 25 |  |
-| kent-state-university-at-kent | 2025-2026 | 0 |  |
+| kent-state-university-at-kent | 2025-2026 | 37 | gpa_below1_pct read as the "totals = 100%" note; ACT 16-19 far from federal 18-25 |
 | kenyon-college | 2025-2026 | 52 |  |
 | kutztown-university-of-pennsylvania | 2025-2026 | 42 |  |
 | lafayette-college | 2025-2026 | 52 |  |
@@ -156,7 +157,7 @@ Built 2026-11-16.
 | northeastern-illinois-university | 2024-2025 | 1 |  |
 | northeastern-university | 2025-2026 | 41 | C1 from the gender rows: admit rate 5.6% vs the residency table's 5.6% (federal 5.2%); applied_total: reader 105257, Gemini 105256; kept the reader's set; act_submit_pct: reader 8, Gemini 6 (quote matched); gpa_below1_pct read as the "totals = 100%" note |
 | northern-arizona-university | 2025-2026 | 48 |  |
-| northwestern-state-university-of-louisiana | 2025-2026 | 44 | reader and Gemini read different documents (2025 vs 2023); used the reader one |
+| northwestern-state-university-of-louisiana | 2025-2026 | 46 | reader and Gemini read different documents (2025 vs 2023); used the reader one |
 | northwestern-university | 2025-2026 | 32 | reader and Gemini read different documents (2025 vs 2024); used the reader one |
 | oakland-university | 2024-2025 | 42 | SAT 920-1160 far from federal 1030-1230 |
 | oberlin-college | 2025-2026 | 53 |  |
@@ -169,6 +170,7 @@ Built 2026-11-16.
 | pennsylvania-state-university-main-campus | 2025-2026 | 33 |  |
 | pittsburg-state-university | 2023-2024 | 0 |  |
 | pitzer-college | 2025-2026 | 42 | transfer counts inconsistent (224, undefined, undefined) |
+| pomona-college | 2023-2024 | 20 | C11 left blank by the school |
 | portland-state-university | 2023-2024 | 36 | gpa_400_pct: reads disagree (9.1 vs 3.7), left out; C11 left blank by the school |
 | pratt-institute-main | 2025-2026 | 19 | reader and Gemini read different documents (2025 vs 2023); used the reader one; C1 failed consistency (applied 7579, admitted 6547, enrolled 847, federal admit rate 0.7325); ACT 21.5-24.5 far from federal 26-31; wait list counts inconsistent (offered 1001, accepted 139, admitted 925) |
 | princeton-university | 2025-2026 | 42 |  |
@@ -209,7 +211,7 @@ Built 2026-11-16.
 | state-university-of-new-york-at-oswego | 2024-2025 | 32 |  |
 | stephen-f-austin-state-university | 2025-2026 | 33 |  |
 | stevens-institute-of-technology | 2025-2026 | 41 |  |
-| stony-brook-university | 2025-2026 | 32 |  |
+| stony-brook-university | 2026-2027 | 33 |  |
 | suny-brockport | 2023-2024 | 33 | C11 left blank by the school; ACT 18-26 far from federal 23-26 |
 | suny-college-at-geneseo | 2023-2024 | 41 | gpa_average out of range; ACT 25.25-26.75 far from federal 26-31 |
 | swarthmore-college | 2025-2026 | 0 |  |
@@ -251,7 +253,7 @@ Built 2026-11-16.
 | university-of-california-berkeley | 2025-2026 | 20 |  |
 | university-of-california-davis | 2025-2026 | 40 |  |
 | university-of-california-irvine | 2025-2026 | 28 |  |
-| university-of-california-los-angeles | 2025-2026 | 26 |  |
+| university-of-california-los-angeles | 2025-2026 | 5 | reader and Gemini read different documents (2026 vs 2025); used the reader one; newer document gave too few values; used the other |
 | university-of-california-riverside | 2025-2026 | 34 | reader and Gemini read different documents (2025 vs 2024); used the reader one |
 | university-of-california-san-diego | 2025-2026 | 41 |  |
 | university-of-california-santa-cruz | 2025-2026 | 20 |  |
@@ -280,7 +282,7 @@ Built 2026-11-16.
 | university-of-maryland-college-park | 2025-2026 | 0 |  |
 | university-of-massachusetts-amherst | 2025-2026 | 50 |  |
 | university-of-massachusetts-dartmouth | 2024-2025 | 47 |  |
-| university-of-massachusetts-lowell | 2024-2025 | 42 | reader and Gemini read different documents (2024 vs 2023); used the reader one |
+| university-of-massachusetts-lowell | 2023-2024 | 26 | reader and Gemini read different documents (2025 vs 2023); used the reader one; newer document gave too few values; used the other; transfer counts inconsistent (1500, undefined, undefined) |
 | university-of-memphis | 2025-2026 | 47 |  |
 | university-of-miami | 2023-2024 | 26 | reader and Gemini read different documents (2025 vs 2023); used the reader one; newer document gave too few values; used the other |
 | university-of-michigan-ann-arbor | 2025-2026 | 45 |  |
@@ -320,7 +322,7 @@ Built 2026-11-16.
 | university-of-southern-california | 2025-2026 | 46 | reader and Gemini read different documents (2025 vs 2024); used the reader one |
 | university-of-southern-mississippi | 2025-2026 | 28 | reader and Gemini read different documents (2025 vs 2024); used the reader one |
 | university-of-the-incarnate-word | 2024-2025 | 40 |  |
-| university-of-toledo | 2024-2025 | 35 |  |
+| university-of-toledo | 2025-2026 | 33 | reader and Gemini read different documents (2025 vs 2024); used the reader one; SAT 980-1245 far from federal 1100-1300 |
 | university-of-utah | 2025-2026 | 45 |  |
 | university-of-vermont | 2025-2026 | 42 |  |
 | university-of-virginia-main-campus | 2025-2026 | 42 |  |
@@ -332,7 +334,7 @@ Built 2026-11-16.
 | university-of-wisconsin-eau-claire | 2025-2026 | 42 | C1 failed consistency (applied 6785, admitted 2612, enrolled 1742, federal admit rate 0.8234) |
 | university-of-wisconsin-green-bay | 2025-2026 | 39 | reader and Gemini read different documents (2025 vs 2023); used the reader one; C1 failed consistency (applied 8984, admitted 6716, enrolled 1175, federal admit rate 0.8859) |
 | university-of-wisconsin-la-crosse | 2025-2026 | 50 |  |
-| university-of-wisconsin-madison | 2025-2026 | 0 |  |
+| university-of-wisconsin-madison | 2025-2026 | 51 | Gemini quoted a web page, not the cited document; used the reader only |
 | university-of-wisconsin-oshkosh | 2025-2026 | 41 | reader and Gemini read different documents (2025 vs 2023); used the reader one |
 | university-of-wisconsin-parkside | 2024-2025 | 41 | C1 failed consistency (applied 2048, admitted 1997, enrolled 522, federal admit rate 0.7539) |
 | university-of-wisconsin-stevens-point | 2025-2026 | 31 | wait list counts inconsistent (offered 9434, accepted 1496, admitted 1732) |

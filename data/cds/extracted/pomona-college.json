@@ -1,0 +1,100 @@
+{
+  "slug": "pomona-college",
+  "cdsYear": "2023-2024",
+  "source": {
+    "title": "Common Data Set",
+    "url": "https://pomona.box.com/s/yidnpqoeuamv5tr0jax3c84xefaa9w6u"
+  },
+  "sourceUrl": "https://www.pomona.edu/node/3345",
+  "researchedAt": "2026-12-04",
+  "extractedBy": "extract-cds",
+  "readerVersion": 13,
+  "docKind": "pdf",
+  "values": {
+    "waitlist_offered": {
+      "value": 845,
+      "quote": "number of qualified applicants offered a place on waiting list: 845"
+    },
+    "waitlist_accepted": {
+      "value": 587,
+      "quote": "number accepting a place on the waiting list: 587"
+    },
+    "waitlist_admitted": {
+      "value": 62,
+      "quote": "number of wait-listed students admitted: 62"
+    },
+    "rank_top10_pct": {
+      "value": 85,
+      "quote": "percent in top tenth of high school graduating class 85.0%"
+    },
+    "rank_top25_pct": {
+      "value": 97,
+      "quote": "percent in top quarter of high school graduating class 97.0%"
+    },
+    "gpa_below1_pct": {
+      "value": 0,
+      "quote": "percent who had gpa below 1.0 total 0.0% 0.0% 0.0%"
+    },
+    "ed_applied": {
+      "value": 1691,
+      "quote": "number of early decision applications received by your institution: 1,691"
+    },
+    "ed_admitted": {
+      "value": 212,
+      "quote": "number of applicants admitted under early decision plan: 212"
+    },
+    "sat_p25": {
+      "value": 1480,
+      "quote": "sat composite (400 - 1600) 1480 1520 1550"
+    },
+    "sat_p50": {
+      "value": 1520,
+      "quote": "sat composite (400 - 1600) 1480 1520 1550"
+    },
+    "sat_p75": {
+      "value": 1550,
+      "quote": "sat composite (400 - 1600) 1480 1520 1550"
+    },
+    "act_p25": {
+      "value": 33,
+      "quote": "act composite (0 - 36) 33 34 35"
+    },
+    "act_p50": {
+      "value": 34,
+      "quote": "act composite (0 - 36) 33 34 35"
+    },
+    "act_p75": {
+      "value": 35,
+      "quote": "act composite (0 - 36) 33 34 35"
+    },
+    "transfer_applied": {
+      "value": 474,
+      "quote": "D2 total 474 34 20"
+    },
+    "transfer_admitted": {
+      "value": 34,
+      "quote": "D2 total 474 34 20"
+    },
+    "transfer_enrolled": {
+      "value": 20,
+      "quote": "D2 total 474 34 20"
+    },
+    "deferral_allowed": {
+      "value": "yes",
+      "quote": "C18 does your institution allow students to postpone enrollment after admission? yes"
+    },
+    "sat_submit_pct": {
+      "value": 29,
+      "quote": "submitting sat scores 29% 120"
+    },
+    "act_submit_pct": {
+      "value": 15,
+      "quote": "submitting act scores 15% 61"
+    },
+    "ed_offered": {
+      "value": "yes",
+      "quote": null
+    }
+  },
+  "concerns": null
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "california-state-university-bakersfield",
+  "cdsYear": "2025-2026",
+  "source": {
+    "title": "Common Data Set",
+    "url": "https://csub.box.com/s/lyzdwd5ky6ii1s73o65nojnlxzst8lha"
+  },
+  "sourceUrl": "https://csub.edu/irpa/reports.shtml",
+  "researchedAt": "2026-12-04",
+  "extractedBy": "extract-cds",
+  "readerVersion": 13,
+  "docKind": "pdf",
+  "values": {
+    "applied_total": {
+      "value": 14532,
+      "quote": "total first-time, first-year (degree-seeking) who applied 12907 1088 537 0 14532"
+    },
+    "admitted_total": {
+      "value": 12230,
+      "quote": "total first-time, first-year (degree-seeking) who were admitted 11189 842 199 12230"
+    },
+    "enrolled_total": {
+      "value": 1366,
+      "quote": "total first-time, first-year (degree-seeking) who enrolled 1321 30 15 0 1366"
+    },
+    "gpa_400_pct": {
+      "value": 15.7,
+      "quote": "percent who had gpa of 4.0 15.70%"
+    },
+    "gpa_375_pct": {
+      "value": 14.3,
+      "quote": "percent who had gpa between 3.75 and 3.99 14.30%"
+    },
+    "gpa_350_pct": {
+      "value": 19.1,
+      "quote": "percent who had gpa between 3.50 and 3.74 19.10%"
+    },
+    "gpa_325_pct": {
+      "value": 15.3,
+      "quote": "percent who had gpa between 3.25 and 3.49 15.30%"
+    },
+    "gpa_300_pct": {
+      "value": 16.8,
+      "quote": "percent who had gpa between 3.00 and 3.24 16.80%"
+    },
+    "gpa_250_pct": {
+      "value": 16.8,
+      "quote": "percent who had gpa between 2.50 and 2.99 16.80%"
+    },
+    "gpa_200_pct": {
+      "value": 1.8,
+      "quote": "percent who had gpa between 2.0 and 2.49 1.80%"
+    },
+    "gpa_100_pct": {
+      "value": 0.2,
+      "quote": "percent who had gpa between 1.0 and 1.99 0.20%"
+    },
+    "gpa_below1_pct": {
+      "value": 0,
+      "quote": "percent who had gpa below 1.0 0.00%"
+    },
+    "gpa_average": {
+      "value": 3.44,
+      "quote": "average high school gpa of all degree-seeking, first-time, first-year c12 3.44"
+    },
+    "sat_p25": {
+      "value": 875,
+      "quote": "sat composite 875 1000 1135"
+    },
+    "sat_p50": {
+      "value": 1000,
+      "quote": "sat composite 875 1000 1135"
+    },
+    "sat_p75": {
+      "value": 1135,
+      "quote": "sat composite 875 1000 1135"
+    },
+    "act_p25": {
+      "value": 19,
+      "quote": "act composite 19 22 23.75"
+    },
+    "act_p50": {
+      "value": 22,
+      "quote": "act composite 19 22 23.75"
+    },
+    "act_p75": {
+      "value": 23.75,
+      "quote": "act composite 19 22 23.75"
+    },
+    "factor_rigor": {
+      "value": "Very Important",
+      "quote": "Rigor of secondary school record"
+    },
+    "factor_class_rank": {
+      "value": "Not Considered",
+      "quote": "Class rank"
+    },
+    "factor_gpa": {
+      "value": "Very Important",
+      "quote": "Academic GPA"
+    },
+    "factor_test_scores": {
+      "value": "Not Considered",
+      "quote": "Standardized test scores"
+    },
+    "factor_essay": {
+      "value": "Not Considered",
+      "quote": "Application Essay"
+    },
+    "factor_recommendations": {
+      "value": "Not Considered",
+      "quote": "Recommendation(s)"
+    },
+    "factor_interview": {
+      "value": "Not Considered",
+      "quote": "Interview"
+    },
+    "factor_extracurriculars": {
+      "value": "Considered",
+      "quote": "Extracurricular activities"
+    },
+    "factor_talent": {
+      "value": "Considered",
+      "quote": "Talent/ability"
+    },
+    "factor_character": {
+      "value": "Not Considered",
+      "quote": "Character/personal qualities"
+    },
+    "factor_first_generation": {
+      "value": "Not Considered",
+      "quote": "First generation"
+    },
+    "factor_alumni": {
+      "value": "Not Considered",
+      "quote": "Alumni/ae relation"
+    },
+    "factor_geography": {
+      "value": "Not Considered",
+      "quote": "Geographical residence"
+    },
+    "factor_state_residency": {
+      "value": "Considered",
+      "quote": "State residency"
+    },
+    "factor_religion": {
+      "value": "Not Considered",
+      "quote": "Religious affiliation/commitment"
+    },
+    "factor_volunteer": {
+      "value": "Not Considered",
+      "quote": "Volunteer work"
+    },
+    "factor_work": {
+      "value": "Not Considered",
+      "quote": "Work experience"
+    },
+    "factor_interest": {
+      "value": "Not Considered",
+      "quote": "Level of applicant's interest"
+    },
+    "transfer_applied": {
+      "value": 4782,
+      "quote": "D2 total 4,782 3,394 1,284"
+    },
+    "transfer_admitted": {
+      "value": 3394,
+      "quote": "D2 total 4,782 3,394 1,284"
+    },
+    "transfer_enrolled": {
+      "value": 1284,
+      "quote": "D2 total 4,782 3,394 1,284"
+    },
+    "deferral_allowed": {
+      "value": "no",
+      "quote": "C18 does your institution allow students to postpone enrollment after no admission?"
+    },
+    "sat_submit_pct": {
+      "value": 6,
+      "quote": "submitting sat scores 6% 69"
+    }
+  },
+  "concerns": null
+}

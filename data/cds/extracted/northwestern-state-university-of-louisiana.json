@@ -6,9 +6,9 @@
     "url": "https://dps.apps.nsula.edu/view/17818/CDS-PDF-2025-2026_PDF_Template.pdf"
   },
   "sourceUrl": "https://www.nsula.edu/oir/",
-  "researchedAt": "2026-11-13",
+  "researchedAt": "2026-12-04",
   "extractedBy": "extract-cds",
-  "readerVersion": 11,
+  "readerVersion": 13,
   "docKind": "pdf",
   "values": {
     "rank_top10_pct": {
@@ -189,6 +189,14 @@
     "deferral_allowed": {
       "value": "yes",
       "quote": "C18 does your institution allow students to postpone enrollment after admission? ☐ x yes ☐ no n/a"
+    },
+    "sat_submit_pct": {
+      "value": 1.96,
+      "quote": "submitting sat scores 21 1.96"
+    },
+    "act_submit_pct": {
+      "value": 90.84,
+      "quote": "submitting act scores 90.84 972"
     }
   },
   "concerns": null

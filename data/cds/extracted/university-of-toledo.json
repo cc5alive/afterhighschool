@@ -1,59 +1,59 @@
 {
   "slug": "university-of-toledo",
-  "cdsYear": "2024-2025",
+  "cdsYear": "2025-2026",
   "source": {
-    "title": "Common Data Set 2024-2025",
-    "url": "https://www.utoledo.edu/offices/institutional-research/report-library/common-data-set/docs/cds-2024-2025.pdf"
+    "title": "Common Data Set 2025-2026",
+    "url": "https://www.utoledo.edu/offices/institutional-research/report-library/common-data-set/docs/cds-2025-2026.pdf"
   },
-  "sourceUrl": "https://www.utoledo.edu/offices/institutional-research/report-library/common-data-set/docs/cds-2024-2025.pdf",
-  "researchedAt": "2026-11-16",
+  "sourceUrl": "https://www.utoledo.edu/offices/institutional-research/report-library/common-data-set/docs/cds-2025-2026.pdf",
+  "researchedAt": "2026-12-04",
   "extractedBy": "extract-cds",
   "readerVersion": 13,
   "docKind": "pdf",
   "values": {
     "applied_total": {
-      "value": 11067,
-      "quote": "total first-time, first-year who applied 11067 6642 2759 1666 0"
+      "value": 10571,
+      "quote": "total first-time, first-year (degree-seeking) who applied 6582 2620 1369 0 10571"
     },
     "admitted_total": {
-      "value": 10184,
-      "quote": "total first-time, first-year who were admitted 10184 6399 2602 1183 0"
+      "value": 9397,
+      "quote": "total first-time, first-year (degree-seeking) who were admitted 6078 2324 995 0 9397"
     },
     "enrolled_total": {
-      "value": 1917,
-      "quote": "total first-time, first-year who enrolled 1917 1436 346 135 0"
+      "value": 1723,
+      "quote": "total first-time, first-year (degree-seeking) who enrolled 1332 326 65 0 1723"
     },
     "rank_top10_pct": {
-      "value": 22.29,
-      "quote": "percent in top tenth of high school graduating class 22.29%"
+      "value": 21.5,
+      "quote": "percent in top tenth of high school graduating class 21.5 %"
     },
     "rank_top25_pct": {
-      "value": 46.77,
-      "quote": "percent in top quarter of high school graduating class 46.77%"
+      "value": 48.2,
+      "quote": "percent in top quarter of high school graduating class 48.2 %"
     },
     "sat_p25": {
-      "value": 1040,
-      "quote": "sat composite 1040 1150 1260"
+      "value": 980,
+      "quote": "sat composite 980 1130 1245"
     },
     "sat_p50": {
-      "value": 1150,
-      "quote": "sat composite 1040 1150 1260"
+      "value": 1130,
+      "quote": "sat composite 980 1130 1245"
     },
     "sat_p75": {
-      "value": 1260,
-      "quote": "sat composite 1040 1150 1260"
+      "value": 1245,
+      "quote": "sat composite 980 1130 1245"
     },
     "act_p25": {
       "value": 20,
-      "quote": "act composite 20 24 27"
+      "quote": "act composite 20 23 26"
     },
     "act_p50": {
-      "value": 24,
-      "quote": "act composite 20 24 27"
+      "value": 23,
+      "quote": "act composite 20 23 26"
     },
     "act_p75": {
-      "value": 27,
-      "quote": "act composite 20 24 27"
+      "value": 26,
+      "quote": "act composite 20 23 26"
     },
     "factor_rigor": {
       "value": "Not Considered",
@@ -128,24 +128,32 @@
       "quote": "Level of applicant's interest"
     },
     "transfer_applied": {
-      "value": 1245,
-      "quote": "D2 total 1,245 1,135 601"
+      "value": 1353,
+      "quote": "D2 total 1,353 1,197 637"
     },
     "transfer_admitted": {
-      "value": 1135,
-      "quote": "D2 total 1,245 1,135 601"
+      "value": 1197,
+      "quote": "D2 total 1,353 1,197 637"
     },
     "transfer_enrolled": {
-      "value": 601,
-      "quote": "D2 total 1,245 1,135 601"
+      "value": 637,
+      "quote": "D2 total 1,353 1,197 637"
+    },
+    "deferral_allowed": {
+      "value": "yes",
+      "quote": "C18 does your institution allow students to postpone enrollment after admission? yes"
+    },
+    "deferral_max": {
+      "value": "12 months",
+      "quote": "C18 maximum period of postponement: 12 months"
     },
     "sat_submit_pct": {
       "value": 19,
-      "quote": "submitting sat scores 19% 372"
+      "quote": "submitting sat scores 19% 323"
     },
     "act_submit_pct": {
-      "value": 38,
-      "quote": "submitting act scores 38% 722"
+      "value": 33,
+      "quote": "submitting act scores 33% 576"
     }
   },
   "concerns": null

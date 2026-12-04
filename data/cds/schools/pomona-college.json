@@ -1,0 +1,52 @@
+{
+  "slug": "pomona-college",
+  "cdsYear": "2023-2024",
+  "source": {
+    "title": "Common Data Set",
+    "url": "https://pomona.box.com/s/yidnpqoeuamv5tr0jax3c84xefaa9w6u"
+  },
+  "builtAt": "2026-12-04",
+  "values": {
+    "waitlist_offered": 845,
+    "waitlist_accepted": 587,
+    "waitlist_admitted": 62,
+    "sat_submit_pct": 29,
+    "act_submit_pct": 15,
+    "sat_p25": 1480,
+    "sat_p50": 1520,
+    "sat_p75": 1550,
+    "act_p25": 33,
+    "act_p50": 34,
+    "act_p75": 35,
+    "rank_top10_pct": 85,
+    "rank_top25_pct": 97,
+    "ed_applied": 1691,
+    "ed_admitted": 212,
+    "deferral_allowed": "yes",
+    "transfer_applied": 474,
+    "transfer_admitted": 34,
+    "transfer_enrolled": 20,
+    "ed_offered": "yes"
+  },
+  "basis": {
+    "waitlist_offered": "reader",
+    "waitlist_accepted": "reader",
+    "waitlist_admitted": "reader",
+    "sat_submit_pct": "reader",
+    "act_submit_pct": "reader",
+    "sat_p25": "reader",
+    "sat_p50": "reader",
+    "sat_p75": "reader",
+    "act_p25": "reader",
+    "act_p50": "reader",
+    "act_p75": "reader",
+    "rank_top10_pct": "reader",
+    "rank_top25_pct": "reader",
+    "ed_applied": "reader",
+    "ed_admitted": "reader",
+    "deferral_allowed": "reader",
+    "transfer_applied": "reader",
+    "transfer_admitted": "reader",
+    "transfer_enrolled": "reader"
+  }
+}

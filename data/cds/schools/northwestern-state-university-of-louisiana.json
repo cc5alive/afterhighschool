@@ -5,11 +5,13 @@
     "title": "Common Data Set",
     "url": "https://dps.apps.nsula.edu/view/17818/CDS-PDF-2025-2026_PDF_Template.pdf"
   },
-  "builtAt": "2026-11-16",
+  "builtAt": "2026-12-04",
   "values": {
     "applied_total": 2723,
     "admitted_total": 2578,
     "enrolled_total": 1057,
+    "sat_submit_pct": 1.96,
+    "act_submit_pct": 90.84,
     "sat_p25": 910,
     "sat_p50": 980,
     "sat_p75": 1110,
@@ -56,6 +58,8 @@
     "applied_total": "reader",
     "admitted_total": "reader",
     "enrolled_total": "reader",
+    "sat_submit_pct": "reader",
+    "act_submit_pct": "reader",
     "sat_p25": "reader",
     "sat_p50": "reader",
     "sat_p75": "reader",

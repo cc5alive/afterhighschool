@@ -1,130 +1,132 @@
 {
   "slug": "stony-brook-university",
-  "cdsYear": "2025-2026",
+  "cdsYear": "2026-2027",
   "source": {
     "title": "Common Data Set",
-    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx"
+    "url": "https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS-Excel-2026-2027-Prelim.xlsx"
   },
   "sourceUrl": "https://www.stonybrook.edu/irpe/factbook/common-data-set.html",
-  "researchedAt": "2026-11-16",
+  "researchedAt": "2026-12-04",
   "extractedBy": "extract-cds",
   "readerVersion": 13,
   "docKind": "xlsx",
   "values": {
-    "waitlist_offered": {
-      "value": 10563,
-      "quote": "number of qualified applicants offered a place on waiting list: 10563"
-    },
-    "waitlist_accepted": {
-      "value": 5191,
-      "quote": "number accepting a place on the waiting list: 5191"
-    },
-    "waitlist_admitted": {
-      "value": 3462,
-      "quote": "number of wait-listed students admitted: 3462"
-    },
-    "rank_top10_pct": {
-      "value": 0.587,
-      "quote": "percent in top tenth of high school graduating class 0.587"
-    },
-    "rank_top25_pct": {
-      "value": 0.862,
-      "quote": "percent in top quarter of high school graduating class 0.862"
-    },
-    "rank_submit_pct": {
-      "value": 0.31,
-      "quote": "percent of total first-time, first-year students who submitted high school class rank: 0.31"
-    },
-    "gpa_400_pct": {
-      "value": 0.4543,
-      "quote": "percent who had gpa of 4.0 0.5829 0.3646 0.4543"
-    },
-    "gpa_375_pct": {
-      "value": 0.2476,
-      "quote": "percent who had gpa between 3.75 and 3.99 0.2371 0.2549 0.2476"
-    },
-    "gpa_350_pct": {
-      "value": 0.1759,
-      "quote": "percent who had gpa between 3.50 and 3.74 0.1351 0.2044 0.1759"
-    },
-    "gpa_325_pct": {
-      "value": 0.0775,
-      "quote": "percent who had gpa between 3.25 and 3.49 0.0319 0.1093 0.0775"
-    },
-    "gpa_300_pct": {
-      "value": 0.0432,
-      "quote": "percent who had gpa between 3.00 and 3.24 0.0129 0.0643 0.0432"
-    },
-    "gpa_250_pct": {
-      "value": 0.0013,
-      "quote": "percent who had gpa between 2.50 and 2.99 0 0.002 0.0013"
-    },
-    "gpa_200_pct": {
-      "value": 0.0003,
-      "quote": "percent who had gpa between 2.0 and 2.49 0 0.0004 0.0003"
-    },
-    "gpa_100_pct": {
-      "value": 0,
-      "quote": "percent who had gpa between 1.0 and 1.99 0 0 0"
-    },
-    "gpa_below1_pct": {
-      "value": 0,
-      "quote": "percent who had gpa below 1.0 0 0 0"
-    },
-    "gpa_submit_pct": {
-      "value": 0.9995,
-      "quote": "percent of total first-time, first-year students who submitted high school gpa: 0.9995"
-    },
     "applied_total": {
-      "value": 64197,
-      "quote": "total first-time, first-year males who applied 29393 / total first-time, first-year females who applied 34762 / total first-time, first-year students of unknown sex who applied 42",
-      "how": "sum of gender rows"
+      "value": 66116,
+      "quote": "total first-time, first-year (degree-seeking) who applied 43949 14229 7938 0 66116"
     },
     "admitted_total": {
-      "value": 30930,
-      "quote": "total first-time, first-year males who were admitted 13746 / total first-time, first-year females who were admitted 17167 / total first-time, first-year students of unknown sex who were admitted 17",
-      "how": "sum of gender rows"
+      "value": 34637,
+      "quote": "total first-time, first-year (degree-seeking) who were admitted 19857 9053 5727 0 34637"
     },
     "enrolled_total": {
-      "value": 3964,
-      "quote": "total first-time, first-year males who enrolled 2024 / total first-time, first-year females who enrolled 1940 / total first-time, first-year students of unknown sex who enrolled 0",
-      "how": "sum of gender rows"
+      "value": 4139,
+      "quote": "total first-time, first-year (degree-seeking) who enrolled 3319 361 459 0 4139",
+      "alt": {
+        "value": 4140,
+        "quote": "total first-time, first-year males who enrolled 2119 / total first-time, first-year females who enrolled 2021 / total first-time, first-year students of unknown sex who enrolled 0",
+        "how": "sum of gender rows"
+      }
+    },
+    "waitlist_offered": {
+      "value": 7071,
+      "quote": "number of qualified applicants offered a place on waiting list: 7071"
+    },
+    "waitlist_accepted": {
+      "value": 2981,
+      "quote": "number accepting a place on the waiting list: 2981"
+    },
+    "waitlist_admitted": {
+      "value": 2345,
+      "quote": "number of wait-listed students admitted: 2345"
+    },
+    "rank_top10_pct": {
+      "value": 0.548,
+      "quote": "percent in top tenth of high school graduating class 0.548"
+    },
+    "rank_top25_pct": {
+      "value": 0.847,
+      "quote": "percent in top quarter of high school graduating class 0.847"
+    },
+    "rank_submit_pct": {
+      "value": 0.3052,
+      "quote": "percent of total first-time, first-year students who submitted high school class rank: 0.3052"
+    },
+    "gpa_400_pct": {
+      "value": 0.4641,
+      "quote": "percent who had gpa of 4.0 0.5755 0.323 0.4641"
+    },
+    "gpa_375_pct": {
+      "value": 0.2672,
+      "quote": "percent who had gpa between 3.75 and 3.99 0.2584 0.2784 0.2672"
+    },
+    "gpa_350_pct": {
+      "value": 0.1636,
+      "quote": "percent who had gpa between 3.50 and 3.74 0.1161 0.2238 0.1636"
+    },
+    "gpa_325_pct": {
+      "value": 0.0756,
+      "quote": "percent who had gpa between 3.25 and 3.49 0.043 0.1169 0.0756"
+    },
+    "gpa_300_pct": {
+      "value": 0.0268,
+      "quote": "percent who had gpa between 3.00 and 3.24 0.007 0.0518 0.0268"
+    },
+    "gpa_250_pct": {
+      "value": 0.0033,
+      "quote": "percent who had gpa between 2.50 and 2.99 0.0033 0.0015"
+    },
+    "gpa_200_pct": {
+      "value": 0.0028,
+      "quote": "percent who had gpa between 2.0 and 2.49 0.0028 0.0012"
+    },
+    "gpa_submit_pct": {
+      "value": 0.9937,
+      "quote": "percent of total first-time, first-year students who submitted high school gpa: 0.9937"
+    },
+    "ea_applied": {
+      "value": 25086,
+      "quote": "number of early action applications received by your institution: 25086"
+    },
+    "ea_admitted": {
+      "value": 16929,
+      "quote": "number of applicants admitted under early action plan: 16929"
     },
     "sat_p25": {
-      "value": 1350,
-      "quote": "sat composite 1350 1410 1470"
+      "value": 1310,
+      "quote": "sat composite 1310 1390 1460"
     },
     "sat_p50": {
-      "value": 1410,
-      "quote": "sat composite 1350 1410 1470"
+      "value": 1390,
+      "quote": "sat composite 1310 1390 1460"
     },
     "sat_p75": {
-      "value": 1470,
-      "quote": "sat composite 1350 1410 1470"
+      "value": 1460,
+      "quote": "sat composite 1310 1390 1460"
     },
     "act_p25": {
-      "value": 30,
-      "quote": "act composite 30 32 34"
+      "value": 29,
+      "quote": "act composite 29 32 34"
     },
     "act_p50": {
       "value": 32,
-      "quote": "act composite 30 32 34"
+      "quote": "act composite 29 32 34"
     },
     "act_p75": {
       "value": 34,
-      "quote": "act composite 30 32 34"
+      "quote": "act composite 29 32 34"
     },
     "transfer_applied": {
       "value": 7021,
-      "quote": "D2 total 7021 3094 1364"
+      "quote": "D2 total 7021 3182 1496"
     },
     "transfer_admitted": {
-      "value": 3094,
-      "quote": "D2 total 7021 3094 1364"
+      "value": 3182,
+      "quote": "D2 total 7021 3182 1496"
     },
     "transfer_enrolled": {
-      "value": 1364,
-      "quote": "D2 total 7021 3094 1364"
+      "value": 1496,
+      "quote": "D2 total 7021 3182 1496"
     },
     "deferral_allowed": {
       "value": "yes",
@@ -135,12 +137,16 @@
       "quote": "C18 maximum period of postponement: 1 Year"
     },
     "sat_submit_pct": {
-      "value": 0.38,
-      "quote": "submitting sat scores 0.38 1507"
+      "value": 0.537,
+      "quote": "submitting sat scores 0.537 2222"
     },
     "act_submit_pct": {
-      "value": 0.04,
-      "quote": "submitting act scores 0.04 158"
+      "value": 0.036,
+      "quote": "submitting act scores 0.036 149"
+    },
+    "ea_offered": {
+      "value": "yes",
+      "quote": null
     }
   },
   "concerns": null

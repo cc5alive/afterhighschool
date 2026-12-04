@@ -1,0 +1,224 @@
+{
+  "slug": "university-of-wisconsin-madison",
+  "cdsYear": "2025-2026",
+  "source": {
+    "title": "Common Data Set",
+    "url": "https://uwmadison.box.com/s/ilx9kil11ninf8vwj1z87vumhuvpw4px"
+  },
+  "sourceUrl": "https://data.wisc.edu/common-data-set-and-rankings/",
+  "researchedAt": "2026-12-04",
+  "extractedBy": "extract-cds",
+  "readerVersion": 13,
+  "docKind": "xlsx",
+  "values": {
+    "applied_total": {
+      "value": 73912,
+      "quote": "C.116 total first-time, first-year students who applied: 73912"
+    },
+    "admitted_total": {
+      "value": 30167,
+      "quote": "C.117 total first-time, first-year students who were admitted: 30167"
+    },
+    "enrolled_total": {
+      "value": 8495,
+      "quote": "C.118 total first-time, first-year students who enrolled: 8495"
+    },
+    "waitlist_offered": {
+      "value": 6476,
+      "quote": "C.202 number of qualified applicants offered a place on waiting list:: 6476"
+    },
+    "waitlist_accepted": {
+      "value": 4317,
+      "quote": "C.203 number accepting a place on the waiting list:: 4317"
+    },
+    "waitlist_admitted": {
+      "value": 1088,
+      "quote": "C.204 number of wait-listed students admitted:: 1088"
+    },
+    "rank_top10_pct": {
+      "value": 58.4,
+      "quote": "C.1001 percent in top tenth of high school graduating class: 0.584"
+    },
+    "rank_top25_pct": {
+      "value": 90.8,
+      "quote": "C.1002 percent in top quarter of high school graduating class: 0.908"
+    },
+    "rank_submit_pct": {
+      "value": 35.5,
+      "quote": "C.1006 percent of total first-time, first-year students who submitted high school class rank:: 0.355"
+    },
+    "gpa_average": {
+      "value": 3.91,
+      "quote": "C.1201 average high school gpa of all degree-seeking, first-time, first-year students who submitted gpa:: 3.91"
+    },
+    "gpa_submit_pct": {
+      "value": 94,
+      "quote": "C.1202 percent of total first-time, first-year students who submitted high school gpa:: 0.94"
+    },
+    "sat_p25": {
+      "value": 1400,
+      "quote": "C.905 sat composite: 25th percentile: 1400"
+    },
+    "sat_p50": {
+      "value": 1450,
+      "quote": "C.906 sat composite: 50th percentile: 1450"
+    },
+    "sat_p75": {
+      "value": 1490,
+      "quote": "C.907 sat composite: 75th percentile: 1490"
+    },
+    "act_p25": {
+      "value": 29,
+      "quote": "C.914 act composite: 25th percentile: 29"
+    },
+    "act_p50": {
+      "value": 31,
+      "quote": "C.915 act composite: 50th percentile: 31"
+    },
+    "act_p75": {
+      "value": 33,
+      "quote": "C.916 act composite: 75th percentile: 33"
+    },
+    "transfer_applied": {
+      "value": 4677,
+      "quote": "D.204 total: 4677"
+    },
+    "transfer_admitted": {
+      "value": 2652,
+      "quote": "D.208 total: 2652"
+    },
+    "transfer_enrolled": {
+      "value": 1322,
+      "quote": "D.212 total: 1322"
+    },
+    "deferral_allowed": {
+      "value": "yes",
+      "quote": "C.1801 does your institution allow students to postpone enrollment after admission?: Yes"
+    },
+    "deferral_max": {
+      "value": "1 Year",
+      "quote": "C.1802 if yes, maximum period of postponement:: 1 Year"
+    },
+    "sat_submit_pct": {
+      "value": 11.8,
+      "quote": "C.901 percent submitting sat scores: 0.118"
+    },
+    "act_submit_pct": {
+      "value": 28.7,
+      "quote": "C.902 percent submitting act scores: 0.287"
+    },
+    "ed_offered": {
+      "value": "no",
+      "quote": "C.2101 does your institution offer an early decision plan (an admission plan that permits students to apply and be notified of an admission decision well in advance of the regular notification date and that asks students to commit to attend"
+    },
+    "factor_rigor": {
+      "value": "Very Important",
+      "quote": "C.701 rigor of secondary school record: Very Important"
+    },
+    "factor_class_rank": {
+      "value": "Considered",
+      "quote": "C.702 class rank: Considered"
+    },
+    "factor_gpa": {
+      "value": "Very Important",
+      "quote": "C.703 academic gpa: Very Important"
+    },
+    "factor_test_scores": {
+      "value": "Considered",
+      "quote": "C.704 standardized test scores: Considered"
+    },
+    "factor_essay": {
+      "value": "Important",
+      "quote": "C.705 application essay: Important"
+    },
+    "factor_recommendations": {
+      "value": "Important",
+      "quote": "C.706 recommendation(s): Important"
+    },
+    "factor_interview": {
+      "value": "Not Considered",
+      "quote": "C.707 interview: Not Considered"
+    },
+    "factor_extracurriculars": {
+      "value": "Important",
+      "quote": "C.708 extracurricular activities: Important"
+    },
+    "factor_talent": {
+      "value": "Considered",
+      "quote": "C.709 talent/ability: Considered"
+    },
+    "factor_character": {
+      "value": "Important",
+      "quote": "C.710 character/personal qualities: Important"
+    },
+    "factor_first_generation": {
+      "value": "Considered",
+      "quote": "C.711 first generation: Considered"
+    },
+    "factor_alumni": {
+      "value": "Not Considered",
+      "quote": "C.712 alumni/ae relation: Not Considered"
+    },
+    "factor_geography": {
+      "value": "Considered",
+      "quote": "C.713 geographical residence: Considered"
+    },
+    "factor_state_residency": {
+      "value": "Important",
+      "quote": "C.714 state residency: Important"
+    },
+    "factor_religion": {
+      "value": "Not Considered",
+      "quote": "C.715 religious affiliation/commitment: Not Considered"
+    },
+    "factor_volunteer": {
+      "value": "Considered",
+      "quote": "C.716 volunteer work: Considered"
+    },
+    "factor_work": {
+      "value": "Considered",
+      "quote": "C.717 work experience: Considered"
+    },
+    "factor_interest": {
+      "value": "Not Considered",
+      "quote": "C.718 level of applicant's interest: Not Considered"
+    },
+    "gpa_400_pct": {
+      "value": 53.9,
+      "quote": "C.1121 percent who had gpa of 4.0: 0.539"
+    },
+    "gpa_375_pct": {
+      "value": 33.72,
+      "quote": "C.1122 percent who had gpa between 3.75 and 3.99: 0.3372"
+    },
+    "gpa_350_pct": {
+      "value": 8.5,
+      "quote": "C.1123 percent who had gpa between 3.50 and 3.74: 0.085"
+    },
+    "gpa_325_pct": {
+      "value": 2.9,
+      "quote": "C.1124 percent who had gpa between 3.25 and 3.49: 0.029"
+    },
+    "gpa_300_pct": {
+      "value": 0.73,
+      "quote": "C.1125 percent who had gpa between 3.00 and 3.24: 0.0073"
+    },
+    "gpa_250_pct": {
+      "value": 0.25,
+      "quote": "C.1126 percent who had gpa between 2.50 and 2.99: 0.0025"
+    },
+    "gpa_200_pct": {
+      "value": 0,
+      "quote": "C.1127 percent who had gpa between 2.0 and 2.49: 0"
+    },
+    "gpa_100_pct": {
+      "value": 0,
+      "quote": "C.1128 percent who had gpa between 1.0 and 1.99: 0"
+    },
+    "gpa_below1_pct": {
+      "value": 0,
+      "quote": "C.1129 percent who had gpa below 1.0: 0"
+    }
+  },
+  "concerns": null
+}
