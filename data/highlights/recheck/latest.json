@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-16",
+ "checkedAt": "2026-12-16",
  "facts": 1279,
  "rows": [
   {
@@ -24,6 +24,20 @@
    "browserChecked": true
   },
   {
+   "slug": "albright-college",
+   "fact": 0,
+   "text": "Nearly half of all students at Albright combine two or three disciplines into personalized co-majors.",
+   "sources": [
+    "https://www.albright.edu/about/history"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "andrews-university",
    "fact": 0,
    "text": "Andrews University serves as the flagship higher education institution of the Seventh-day Adventist Church.",
@@ -43,6 +57,20 @@
    "browserChecked": true
   },
   {
+   "slug": "austin-college",
+   "fact": 0,
+   "text": "Under Austin College's Compass curriculum, undergraduate students are required to complete three January Term (JanTerm) intensive courses and one Applied Learning Experience such as research, an internship, or community-based learning.",
+   "sources": [
+    "https://www.austincollege.edu/academics"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "bryan-college-of-health-sciences",
    "fact": 0,
    "text": "Through the Bryan Nursing Access Program, students complete their first two years tuition-free at Chadron, Peru, or Wayne State College before transferring to Bryan with a guaranteed spot in the BSN program.",
@@ -54,6 +82,20 @@
    ],
    "reviewedAt": "2026-11-05",
    "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "california-lutheran-university",
+   "fact": 1,
+   "text": "Cal Lutheran's Public Price Promise scholarship covers the difference in average cost of attendance between Cal Lutheran and University of California schools.",
+   "sources": [
+    "https://www.callutheran.edu/financial-aid/scholarships-grants/details/public-price-promise.html"
+   ],
+   "statuses": [
+    404
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "source gone",
    "browserChecked": true
   },
   {
@@ -95,25 +137,6 @@
    "browserChecked": true
   },
   {
-   "slug": "charleston-southern-university",
-   "fact": 0,
-   "text": "Through the Buc Promise program, eligible South Carolina residents are guaranteed 100% tuition coverage through combined federal, state, and institutional aid.",
-   "sources": [
-    "https://www.charlestonsouthern.edu/admissions/financial-aid/types-of-aid/tuition-promise-program/"
-   ],
-   "statuses": [
-    200
-   ],
-   "reviewedAt": "2026-11-05",
-   "missingNumbers": [
-    "100"
-   ],
-   "missingNames": [],
-   "quoteGone": false,
-   "result": "number not on page",
-   "browserChecked": true
-  },
-  {
    "slug": "colby-college",
    "fact": 0,
    "text": "Through the Colby Commitment, Colby meets 100% of demonstrated need without loans. Families earning $75,000 or less with typical assets pay $0, and families earning up to $150,000 pay no more than $15,000.",
@@ -139,25 +162,6 @@
    ],
    "reviewedAt": "2026-11-05",
    "result": "could not load",
-   "browserChecked": true
-  },
-  {
-   "slug": "college-of-the-ozarks",
-   "fact": 0,
-   "text": "Every student works on campus 15 hours a week, plus two 40-hour work weeks each school year.",
-   "sources": [
-    "https://www.cofo.edu/Cost"
-   ],
-   "statuses": [
-    200
-   ],
-   "reviewedAt": "2026-11-05",
-   "missingNumbers": [
-    "40"
-   ],
-   "missingNames": [],
-   "quoteGone": false,
-   "result": "number not on page",
    "browserChecked": true
   },
   {
@@ -206,34 +210,24 @@
    "reviewedAt": "2026-11-05",
    "missingNumbers": [],
    "missingNames": [
-    "roman",
-    "catholic",
-    "philosophy",
-    "philosophical",
-    "theological",
-    "studies"
+    "roman"
    ],
    "quoteGone": false,
    "result": "name not on page",
    "browserChecked": true
   },
   {
-   "slug": "cottey-college",
+   "slug": "coppin-state-university",
    "fact": 0,
-   "text": "Cottey is a women's college owned by the P.E.O. Sisterhood, an organization of more than 200,000 women who support its students.",
+   "text": "Coppin State University offers in-state tuition rates to students from states with two or fewer Historically Black Colleges and Universities (HBCUs).",
    "sources": [
-    "https://cottey.edu/why-cottey/"
+    "https://www.coppin.edu/news/coppin-state-university-lowers-costs-residential-students-amid-rising-higher-education"
    ],
    "statuses": [
-    200
+    403
    ],
    "reviewedAt": "2026-11-05",
-   "missingNumbers": [
-    "200000"
-   ],
-   "missingNames": [],
-   "quoteGone": false,
-   "result": "number not on page",
+   "result": "could not load",
    "browserChecked": true
   },
   {
@@ -289,6 +283,20 @@
    "browserChecked": true
   },
   {
+   "slug": "francis-marion-university",
+   "fact": 0,
+   "text": "The Patriot Promise program covers the cost of all tuition and fees during the first year for freshmen who are South Carolina residents with demonstrated financial need.",
+   "sources": [
+    "https://www.fmarion.edu/admissions/exceptional-journey/"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "georgetown-university",
    "fact": 0,
    "text": "Students in the Walsh School of Foreign Service must reach proficiency in a second language to graduate.",
@@ -338,6 +346,39 @@
    "browserChecked": true
   },
   {
+   "slug": "grove-city-college",
+   "fact": 0,
+   "text": "Grove City doesn't participate in federal financial aid programs, so its aid is more limited and comes from private sources.",
+   "sources": [
+    "https://blogs.gcc.edu/insider/2017/11/25/parents-perspective-grove-city-college-ivy-league-university/"
+   ],
+   "statuses": [
+    503
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "hult-international-business-school",
+   "fact": 0,
+   "text": "Undergraduate students at Hult can take advantage of Global Campus Rotation to complete degree studies across campus locations in Boston, London, Dubai, and San Francisco.",
+   "sources": [
+    "https://www.hult.edu/undergraduate/global-rotation/"
+   ],
+   "statuses": [
+    200
+   ],
+   "reviewedAt": "2026-11-05",
+   "missingNumbers": [],
+   "missingNames": [
+    "francisco"
+   ],
+   "quoteGone": false,
+   "result": "name not on page",
+   "browserChecked": true
+  },
+  {
    "slug": "johns-hopkins-university",
    "fact": 0,
    "text": "Starting in 2026–27, undergraduates from families earning up to $200,000 pay no tuition, and at $100,000 or less the typical family pays nothing at all.",
@@ -354,6 +395,41 @@
    "missingNames": [],
    "quoteGone": false,
    "result": "number not on page",
+   "browserChecked": true
+  },
+  {
+   "slug": "lagrange-college",
+   "fact": 0,
+   "text": "LaGrange College offers its Study-Away Commitment to help fund off-campus travel experiences at the end of the sophomore or junior year, offering grants up to $2,000.",
+   "sources": [
+    "https://www.lagrange.edu/academics/undergraduate/study-away-commitment/index.html"
+   ],
+   "statuses": [
+    200
+   ],
+   "reviewedAt": "2026-11-05",
+   "missingNumbers": [
+    "2000"
+   ],
+   "missingNames": [
+    "commitment"
+   ],
+   "quoteGone": false,
+   "result": "number not on page",
+   "browserChecked": true
+  },
+  {
+   "slug": "lenoir-rhyne-university",
+   "fact": 0,
+   "text": "Lenoir-Rhyne University's LR Promise guarantees half off tuition to all undergraduates who maintain a minimum GPA of 3.5.",
+   "sources": [
+    "https://www.lr.edu/news/lenoir-rhyne-earns-dual-recognition-us-news-world-report-rankings"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
    "browserChecked": true
   },
   {
@@ -395,6 +471,20 @@
    "browserChecked": true
   },
   {
+   "slug": "manhattan-university",
+   "fact": 0,
+   "text": "Starting in fall 2027, entering undergraduate and transfer students lock in one baseline tuition rate for eight consecutive semesters through the Jasper Guarantee.",
+   "sources": [
+    "https://manhattan.edu/admissions/undergraduate/jasper-guarantee"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "massachusetts-college-of-liberal-arts",
    "fact": 1,
    "text": "MCLA offers 85% tuition reduction programs for undergraduate students residing in Connecticut, Maine, New Hampshire, New York, Rhode Island, and Vermont.",
@@ -416,32 +506,6 @@
    ],
    "quoteGone": false,
    "result": "name not on page",
-   "browserChecked": true
-  },
-  {
-   "slug": "midamerica-nazarene-university",
-   "fact": 0,
-   "text": "Traditional undergraduates at MNU must earn 20 Spiritual Formation Credits each semester, including 10 from Tuesday Gathering Chapels.",
-   "sources": [
-    "https://catalog.mnu.edu/content.php?catoid=8&navoid=627"
-   ],
-   "statuses": [
-    202
-   ],
-   "reviewedAt": "2026-11-05",
-   "missingNumbers": [
-    "20",
-    "10"
-   ],
-   "missingNames": [
-    "formation",
-    "credits",
-    "tuesday",
-    "gathering",
-    "chapels"
-   ],
-   "quoteGone": false,
-   "result": "number not on page",
    "browserChecked": true
   },
   {
@@ -500,27 +564,6 @@
    "browserChecked": true
   },
   {
-   "slug": "oakland-university",
-   "fact": 0,
-   "text": "The Golden Guarantee covers 100% of tuition for four years for incoming Michigan freshmen who receive the Michigan Achievement Scholarship, have family income up to $70,000, and have assets under $50,000.",
-   "sources": [
-    "https://www.oakland.edu/tuition-guarantee/",
-    "https://www.oakland.edu/tuition-guarantee/"
-   ],
-   "statuses": [
-    200,
-    200
-   ],
-   "reviewedAt": "2026-11-04",
-   "missingNumbers": [
-    "100"
-   ],
-   "missingNames": [],
-   "quoteGone": false,
-   "result": "number not on page",
-   "browserChecked": true
-  },
-  {
    "slug": "ohio-dominican-university",
    "fact": 0,
    "text": "Under the Columbus Catholic Promise Program, Ohio Dominican University covers remaining tuition and student services fees for Pell-eligible graduates of the Columbus Diocese's 11 high schools after applicable scholarships and aid are applied.",
@@ -540,6 +583,39 @@
    "browserChecked": true
   },
   {
+   "slug": "saint-anselm-college",
+   "fact": 0,
+   "text": "All students take Conversatio, a required year-long interdisciplinary humanities program rooted in the Catholic, Benedictine tradition.",
+   "sources": [
+    "https://www.anselm.edu/academics/core-curriculum/humanities-conversatio"
+   ],
+   "statuses": [
+    200
+   ],
+   "reviewedAt": "2026-11-05",
+   "missingNumbers": [],
+   "missingNames": [
+    "conversatio"
+   ],
+   "quoteGone": false,
+   "result": "name not on page",
+   "browserChecked": true
+  },
+  {
+   "slug": "saint-mary-s-college-of-california",
+   "fact": 0,
+   "text": "All undergraduate students complete the Collegiate Seminar, a required sequence of courses foundational to Saint Mary's core curriculum.",
+   "sources": [
+    "https://www.stmarys-ca.edu/academics/undergraduate/collegiate-seminar"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "san-francisco-state-university",
    "fact": 0,
    "text": "Established in the Fall of 1969, San Francisco State's College of Ethnic Studies was the first program of its kind in the United States.",
@@ -554,17 +630,17 @@
    "browserChecked": true
   },
   {
-   "slug": "south-carolina-state-university",
+   "slug": "southern-utah-university",
    "fact": 0,
-   "text": "SC State is South Carolina's only public land-grant historically Black college and university.",
+   "text": "Southern Utah offers a three-year degree option that turns summer into a full semester, giving students three full semesters a year.",
    "sources": [
-    "https://scsu.edu/academics/programs/sociology.php"
+    "https://www.suu.edu/blog/2022/07/the-college-tour-sam-nelson.html"
    ],
    "statuses": [
-    0
+    404
    ],
    "reviewedAt": "2026-11-05",
-   "result": "could not load",
+   "result": "source gone",
    "browserChecked": true
   },
   {
@@ -653,20 +729,60 @@
    "browserChecked": true
   },
   {
-   "slug": "texas-a-and-m-university-kingsville",
+   "slug": "temple-university",
    "fact": 0,
-   "text": "Under the Javelina Promise, Texas residents with family income of $100,000 or less and financial need have tuition and mandatory fees covered, starting with new students in fall 2027. The limit was $65,000 for earlier classes.",
+   "text": "The Temple Promise covers full-time tuition and the mandatory university services fee for eligible students whose families have an adjusted gross income of $65,000 or less.",
    "sources": [
-    "https://www.tamuk.edu/news/2026/11/TAMUK-Expands-Tuition-Assistance-Program-Adds-On-Campus-Housing-Scholarship.html",
-    "https://www.tamuk.edu/JavelinaPromise/index.html"
+    "https://admissions.temple.edu/costs-aid-scholarships/temple-promise"
    ],
    "statuses": [
-    200,
+    503
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "temple-university",
+   "fact": 1,
+   "text": "Under the Fly in 4 partnership, Temple University guarantees students will complete their degree on time or the university will pay for the remaining coursework.",
+   "sources": [
+    "https://www.fox.temple.edu/academics/undergraduate-programs/tuition-financial-aid"
+   ],
+   "statuses": [
+    503
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "temple-university",
+   "fact": 2,
+   "text": "The Temple Promise covers remaining undergraduate tuition and eligible fees after all other aid is applied for eligible students.",
+   "sources": [
+    "https://admissions.temple.edu/costs-aid-scholarships/temple-promise"
+   ],
+   "statuses": [
+    503
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "texas-a-and-m-university-college-station",
+   "fact": 1,
+   "text": "Corps of Cadets scholarships range from $1,000 to $17,000 and carry no military service obligation.",
+   "sources": [
+    "https://aggie.tamu.edu/paying-for-college/apply-for-scholarships/corps-of-cadets-scholarships.html"
+   ],
+   "statuses": [
     200
    ],
-   "reviewedAt": "2026-11-15",
+   "reviewedAt": "2026-11-05",
    "missingNumbers": [
-    "65000"
+    "17000"
    ],
    "missingNames": [],
    "quoteGone": false,
@@ -685,6 +801,7 @@
    ],
    "reviewedAt": "2026-11-04",
    "missingNumbers": [
+    "2025",
     "26"
    ],
    "missingNames": [],
@@ -784,6 +901,34 @@
    "browserChecked": true
   },
   {
+   "slug": "university-at-buffalo",
+   "fact": 0,
+   "text": "Under UB's Finish in 4 pledge, students who fulfill all requirements but cannot graduate in four years can complete needed courses free of tuition and comprehensive fees.",
+   "sources": [
+    "https://www.buffalo.edu/studentsuccess/succeed/fif.html"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "university-at-buffalo",
+   "fact": 1,
+   "text": "Under Finish in 4, students who fulfill their pledge but cannot finish on schedule receive needed remaining courses free of tuition and fees.",
+   "sources": [
+    "https://www.buffalo.edu/studentsuccess/succeed/fif.html"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "university-of-california-los-angeles",
    "fact": 0,
    "text": "SAT and ACT scores aren't considered at all, even if you send them, like the rest of the University of California.",
@@ -845,6 +990,25 @@
    "browserChecked": true
   },
   {
+   "slug": "university-of-denver",
+   "fact": 0,
+   "text": "Through the Cherrington Global Scholars program, the University of Denver pays for students' flights to and from their study abroad locations.",
+   "sources": [
+    "https://www.du.edu/admission-aid/undergraduate/first-year-applicants"
+   ],
+   "statuses": [
+    200
+   ],
+   "reviewedAt": "2026-11-05",
+   "missingNumbers": [],
+   "missingNames": [
+    "cherrington"
+   ],
+   "quoteGone": false,
+   "result": "name not on page",
+   "browserChecked": true
+  },
+  {
    "slug": "university-of-evansville",
    "fact": 0,
    "text": "Students can spend a semester living and studying at Harlaxton College, the university's 100-room Victorian manor in England.",
@@ -878,6 +1042,34 @@
    "browserChecked": true
   },
   {
+   "slug": "university-of-mississippi",
+   "fact": 0,
+   "text": "Through the Ole Miss Opportunity program, the university guarantees eligible Mississippi residents aid to cover the average cost of tuition, residence hall housing, and meals.",
+   "sources": [
+    "https://olemiss.edu/studentaffairs/ole-miss-opportunity/"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "university-of-mississippi",
+   "fact": 1,
+   "text": "The Ole Miss Opportunity program guarantees financial aid to cover tuition, residence hall housing, and meals for eligible Mississippi residents.",
+   "sources": [
+    "https://olemiss.edu/studentaffairs/ole-miss-opportunity/"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "university-of-missouri-columbia",
    "fact": 0,
    "text": "The Missouri Land Grant covers tuition and mandatory fees for incoming first-year Missouri residents who are Pell Grant-eligible and enroll full-time. It's awarded automatically; file the FAFSA by the priority deadline.",
@@ -897,22 +1089,36 @@
    "browserChecked": true
   },
   {
-   "slug": "university-of-north-carolina-at-charlotte",
+   "slug": "university-of-north-carolina-at-chapel-hill",
    "fact": 0,
-   "text": "Students at 14 partner North Carolina community colleges can join 49erNext, which guarantees admission to UNC Charlotte once they finish an eligible associate degree with the required GPA, plus library and campus access while they're still at community college.",
+   "text": "Low-income students in the Carolina Covenant can graduate debt-free: their aid comes as grants, scholarships and a work-study job instead of loans. There's no separate application, and more than 1 in 10 undergraduates are in it.",
    "sources": [
-    "https://admissions.charlotte.edu/apply/transfer-students/49ernext/"
+    "https://carolinacovenant.unc.edu/"
    ],
    "statuses": [
-    200
+    403
    ],
-   "reviewedAt": "2026-11-05",
+   "reviewedAt": "2026-11-04",
    "missingNumbers": [
-    "14"
+    "10"
    ],
    "missingNames": [],
    "quoteGone": false,
    "result": "number not on page",
+   "browserChecked": true
+  },
+  {
+   "slug": "university-of-north-carolina-at-chapel-hill",
+   "fact": 2,
+   "text": "The Morehead-Cain Scholarship pays all expenses for four years and funds four summers of experiences, from an outdoor leadership course to a professional internship. About 70 students a year receive it.",
+   "sources": [
+    "https://www.unc.edu/?p=170879"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-04",
+   "result": "could not load",
    "browserChecked": true
   },
   {
@@ -927,6 +1133,34 @@
    ],
    "reviewedAt": "2026-11-04",
    "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "university-of-portland",
+   "fact": 0,
+   "text": "The university has been guided by the Congregation of Holy Cross, a Catholic order of priests and brothers, since its inception in 1901.",
+   "sources": [
+    "https://www.up.edu/about-up/index.html"
+   ],
+   "statuses": [
+    0
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "university-of-richmond",
+   "fact": 1,
+   "text": "Beginning in fall 2025, Richmond's Promise to Virginia funds 100% of the cost of tuition, housing, and food for qualified Virginia students whose parental income is $75,000 or less.",
+   "sources": [
+    "https://financialaid.richmond.edu/types-of-aid/virginians/promise.html"
+   ],
+   "statuses": [
+    404
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "source gone",
    "browserChecked": true
   },
   {
@@ -1008,6 +1242,20 @@
    "browserChecked": true
   },
   {
+   "slug": "utica-university",
+   "fact": 0,
+   "text": "Under Utica's Four-Year Graduation Guarantee, students who fulfill their responsibilities but cannot graduate on time take remaining required courses free of tuition and fee charges.",
+   "sources": [
+    "https://www.utica.edu/four-year-guarantee"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
    "slug": "valley-city-state-university",
    "fact": 0,
    "text": "All full-time on-campus students at Valley City State University are issued either a MacBook Air or a Windows-based laptop.",
@@ -1065,25 +1313,6 @@
    "browserChecked": true
   },
   {
-   "slug": "webb-institute",
-   "fact": 0,
-   "text": "Every U.S. citizen and permanent resident who enrolls gets a full-tuition scholarship, worth more than $250,000 over four years.",
-   "sources": [
-    "https://www.webb.edu/admissions/tuition/"
-   ],
-   "statuses": [
-    200
-   ],
-   "reviewedAt": "2026-11-05",
-   "missingNumbers": [
-    "250000"
-   ],
-   "missingNames": [],
-   "quoteGone": false,
-   "result": "number not on page",
-   "browserChecked": true
-  },
-  {
    "slug": "wellesley-college",
    "fact": 0,
    "text": "Wellesley students can cross-register for classes at the Massachusetts Institute of Technology, Babson College, Brandeis University, and Olin College of Engineering, with access to dual-degree engineering programs.",
@@ -1123,6 +1352,20 @@
    "text": "Williams provides a Book Grant that covers the full cost of all required textbooks and course materials for every student receiving financial aid.",
    "sources": [
     "https://www.williams.edu/admission-aid/tuition-aid/types-of-aid-and-financing/"
+   ],
+   "statuses": [
+    403
+   ],
+   "reviewedAt": "2026-11-05",
+   "result": "could not load",
+   "browserChecked": true
+  },
+  {
+   "slug": "wingate-university",
+   "fact": 0,
+   "text": "Wingate University requires undergraduate students to attend 24 Lyceum events across four broad categories as a requirement for graduation.",
+   "sources": [
+    "https://www.wingate.edu/academics/special-programs/lyceum"
    ],
    "statuses": [
     403
